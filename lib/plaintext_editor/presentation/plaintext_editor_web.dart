@@ -26,21 +26,22 @@ class PlaintextEditor extends StatefulWidget {
 class _PlaintextEditorState extends State<PlaintextEditor> {
   late final web.HTMLTextAreaElement _textAreaElement;
   final String _viewType =
-      'modern-web-editor-${DateTime.now().millisecondsSinceEpoch}';
+      'flutter_plaintext_editor-${DateTime.now().millisecondsSinceEpoch}';
 
   @override
   void initState() {
     super.initState();
 
     _textAreaElement = web.HTMLTextAreaElement()
-      ..placeholder = '日記を書いてください'
+      ..placeholder = '日記を書いてください...'
       ..style.width = '100%'
       ..style.height = '100%'
       ..style.border = 'none'
       ..style.outline = 'none'
       ..style.resize = 'none'
       ..style.fontFamily = 'monospace'
-      ..style.fontSize = '16px'
+      ..style.fontSize = '20px'
+      ..style.lineHeight = '2.5'
       ..style.padding = '16px'
       ..style.boxSizing = 'border-box'
       ..style.backgroundColor = '#f5f5f5';
